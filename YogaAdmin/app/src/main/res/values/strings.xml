@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">YogaAdmin</string>
+    <string-array name="day_of_week">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <string-array name="time_slot">
+        <item>08:00 AM</item>
+        <item>10:00 AM</item>
+        <item>01:00 PM</item>
+        <item>03:00 PM</item>
+        <item>05:00 PM</item>
+    </string-array>
+
+    <string-array name="yoga_type">
+        <item>Hatha Yoga</item>
+        <item>Vinyasa Yoga</item>
+        <item>Yin Yoga</item>
+        <item>Power Yoga</item>
+        <item>Ashtanga Yoga</item>
+        <item>Kundalini Yoga</item>
+        <item>Iyengar Yoga</item>
+        <item>Bikram Yoga</item>
+    </string-array>
+
+</resources>
